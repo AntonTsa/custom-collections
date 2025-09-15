@@ -73,7 +73,7 @@ public class Main {
         map.put("Two", 2);
         map.put("Three", 3);
         System.out.println("MyHashMap size: " + map.size());
-        System.out.println("Value for 'Two': " + map.get("Two").get(0));
+        System.out.println("Value for 'Two': " + map.get("Two"));
         map.remove("Two");
         System.out.println("After removal, size: " + map.size());
         System.out.println("Value for 'Two' after removal: " + map.get("Two"));

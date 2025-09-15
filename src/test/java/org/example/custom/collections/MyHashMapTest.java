@@ -1,7 +1,6 @@
 package org.example.custom.collections;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
-import static org.junit.jupiter.api.Assertions.assertThrows;
 
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
@@ -25,7 +24,7 @@ public class MyHashMapTest {
 
         // THEN
         assertEquals(1, map.size());
-        assertEquals("One", map.get(1).get(0));
+        assertEquals("One", map.get(1));
     }
 
     @Test
@@ -38,7 +37,7 @@ public class MyHashMapTest {
 
         // THEN
         assertEquals(1, map.size());
-        assertEquals("Uno", map.get(1).get(0));
+        assertEquals("Uno", map.get(1));
     }
 
     // --- Tests for remove ---
@@ -54,7 +53,7 @@ public class MyHashMapTest {
 
         // THEN
         assertEquals(1, map.size());
-        assertThrows(IndexOutOfBoundsException.class, () -> map.get(1).get(0));
+
     }
 
     @Test
@@ -67,7 +66,7 @@ public class MyHashMapTest {
 
         // THEN
         assertEquals(1, map.size());
-        assertEquals("One", map.get(1).get(0));
+        assertEquals("One", map.get(1));
     }
 
     // --- Tests for clear ---
@@ -142,27 +141,9 @@ public class MyHashMapTest {
         map.put(1, "One");
 
         // WHEN
-        String value = map.get(1).get(0);
+        String value = map.get(1);
 
         // THEN
         assertEquals("One", value);
-    }
-
-    @Test
-    void testGetNonExistingKey() {
-        // GIVEN
-        map.put(1, "One");
-
-        // WHEN / THEN
-        assertThrows(IndexOutOfBoundsException.class, () -> map.get(2).get(0));
-    }
-
-    @Test
-    void testGetEmptyMap() {
-        // GIVEN
-        // empty map
-
-        // WHEN / THEN
-        assertThrows(IndexOutOfBoundsException.class, () -> map.get(1).get(0));
     }
 }

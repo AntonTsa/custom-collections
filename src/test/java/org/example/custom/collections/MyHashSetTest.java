@@ -20,7 +20,7 @@ public class MyHashSetTest {
         // empty set
 
         // WHEN
-        set.put("A");
+        set.add("A");
 
         // THEN
         assertEquals(1, set.size());
@@ -29,10 +29,10 @@ public class MyHashSetTest {
     @Test
     void testPutExistingElement() {
         // GIVEN
-        set.put("A");
+        set.add("A");
 
         // WHEN
-        set.put("A");
+        set.add("A");
 
         // THEN
         assertEquals(1, set.size());
@@ -41,11 +41,11 @@ public class MyHashSetTest {
     @Test
     void testPutMultipleNewElements() {
         // GIVEN
-        set.put("A");
+        set.add("A");
 
         // WHEN
-        set.put("B");
-        set.put("C");
+        set.add("B");
+        set.add("C");
 
         // THEN
         assertEquals(3, set.size());
@@ -55,8 +55,8 @@ public class MyHashSetTest {
     @Test
     void testRemoveExistingElement() {
         // GIVEN
-        set.put("A");
-        set.put("B");
+        set.add("A");
+        set.add("B");
 
         // WHEN
         set.remove("A");
@@ -68,7 +68,7 @@ public class MyHashSetTest {
     @Test
     void testRemoveNonExistingElement() {
         // GIVEN
-        set.put("A");
+        set.add("A");
 
         // WHEN
         set.remove("B");
@@ -80,8 +80,8 @@ public class MyHashSetTest {
     @Test
     void testRemoveAllElements() {
         // GIVEN
-        set.put("A");
-        set.put("B");
+        set.add("A");
+        set.add("B");
 
         // WHEN
         set.remove("A");
@@ -95,8 +95,8 @@ public class MyHashSetTest {
     @Test
     void testClearNonEmptySet() {
         // GIVEN
-        set.put("A");
-        set.put("B");
+        set.add("A");
+        set.add("B");
 
         // WHEN
         set.clear();
@@ -133,8 +133,8 @@ public class MyHashSetTest {
     @Test
     void testSizeNonEmptySet() {
         // GIVEN
-        set.put("A");
-        set.put("B");
+        set.add("A");
+        set.add("B");
 
         // WHEN
         int size = set.size();
@@ -146,8 +146,8 @@ public class MyHashSetTest {
     @Test
     void testSizeAfterManipulations() {
         // GIVEN
-        set.put("A");
-        set.put("B");
+        set.add("A");
+        set.add("B");
 
         // WHEN
         set.remove("A");

@@ -83,9 +83,9 @@ public class Main {
 
     private static void showMyHashSetUsage() {
         MyHashSet<String> set = new MyHashSet<>();
-        set.put("A");
-        set.put("B");
-        set.put("C");
+        set.add("A");
+        set.add("B");
+        set.add("C");
         System.out.println("MyHashSet size: " + set.size());
         set.remove("B");
         System.out.println("After removal, size: " + set.size());

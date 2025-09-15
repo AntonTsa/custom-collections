@@ -66,14 +66,14 @@ I did this using a singly linked Node. It cannot store two nodes with the same k
 - _**size()**_ - returns the size of the collection
 - _**get(K key)**_ - returns the value (V value) by key
 
-<h2>In Addition - HashSet<E></h2>
+<h2>In Addition - HashSet\<E\> </h2>
 
 I wrote my MyHashSet class as an analogue of the [HashSet](https://docs.oracle.com/javase/8/docs/api/java/util/HashSet.html) class.
 I did this using MyHashMap. It cannot store two identical elements. 
 
 <h3>Methods</h3>
 
-- _**put(E value)**_ - adds an element
+- _**add(E value)**_ - adds an element
 - _**remove(E value)**_ - removes an element
 - _**clear()**_ - clears the collection
 - _**size()**_ - returns the size of the collection
